@@ -90,6 +90,7 @@ Hoje, meu principal interesse está em unir **tecnologia e Ciências Sociais**, 
 
 ## 🎓 Formação & Certificações
 
+- 🎓 **Licenciatura em Ciências Sociais** — UFBA *(Em andamento)*
 - 📚 **Desenvolvimento de Sistemas** — SENAI *(Concluído)*
 - ☕ **Introdução ao Java** — SoloLearn, 2024
 - 🧩 **Introdução à POO** — Fundação Bradesco, 2024
