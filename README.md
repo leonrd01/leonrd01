@@ -54,12 +54,12 @@ Meu diferencial está na combinação entre **lógica de desenvolvimento**, **vi
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [📍 PeriffApp](https://github.com/leonrd01/PeriffAppWeb) | TCC do SENAI para conectar moradores de comunidades a prestadores de serviços locais. | HTML, CSS |
+| [📍 PeriffApp](https://github.com/leonrd01/PeriffAppWeb) | TCC do SENAI para conectar moradores de comunidades a prestadores de serviços locais. Projeto desenvolvido do zero, hardcoding. | HTML, CSS |
 | [📊 Gestor de Notas Escolares](https://github.com/leonrd01/gestor-de-notas-escolares) | Gestão de turmas, alunos e notas, com autenticação, relatórios e exportação em PDF. | React, Firebase, Vite, Tailwind CSS |
 | [💈 Gestor Barb](https://github.com/leonrd01/GestorBarb) | Aplicação para gestão de barbearia, construída com suporte de IA para apoiar tarefas do negócio. | React, TypeScript, AI Studio |
 | [🛍️ Arcana Smokes](https://github.com/leonrd01/BrisaFuertOfc) | E-commerce com catálogo, categorias, busca, carrinho e fluxo de checkout. | Next.js, React, TypeScript, Firebase |
 | [💼 Portfólio Profissional](https://github.com/leonrd01/portfolio-profissional---dev-web) | Portfólio pessoal responsivo para apresentação de serviços, projetos e contatos. | React, Vite, TypeScript, Tailwind CSS |
-| [🏛️ Centro Acadêmico CISO](https://github.com/leonrd01/CentroAcad-micoCISO_Site) | Site independente destinado aos alunos de Ciências Sociais da UFBA. | TypeScript |
+| [🏛️ Centro Acadêmico CISO](https://github.com/leonrd01/CentroAcad-micoCISO_Site) | Site independente destinado aos alunos de Ciências Sociais da UFBA. Projeto ainda em processo de idealização. | TypeScript |
 
 ---
 
@@ -83,7 +83,7 @@ Meu diferencial está na combinação entre **lógica de desenvolvimento**, **vi
 | Cargo | Empresa | Período |
 |---|---|---|
 | 🖥️ Estagiário de TI | MG Cred | Dez 2024 – Mar 2025 |
-| 📊 Gestor de Tráfego Pago | Autônomo / PJ | — |
+| 📊 Gestor de Tráfego Pago e Debugger | Autônomo / PJ | — |
 | 📁 Auxiliar Administrativo | SEST SENAT | Mar 2024 – Dez 2024 |
 
 ---
