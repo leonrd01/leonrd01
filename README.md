@@ -16,11 +16,11 @@
 
 ## 🧑‍💻 Sobre mim
 
-Sou estudante de **Desenvolvimento de Sistemas no SENAI** (2023–2026), com foco em desenvolvimento web. Tenho experiência prática com suporte técnico e gestão de tráfego pago, e estou em constante evolução no front-end e back-end.
+Sou técnico em **Desenvolvimento de Sistemas pelo SENAI** e graduando em **Ciências Sociais na UFBA**. Atuo com foco em desenvolvimento web full-stack, somando experiência prática em suporte técnico, infraestrutura e gestão de tráfego pago.
 
-Meu diferencial está na combinação entre **lógica de desenvolvimento**, **visão técnica de infraestrutura** e **sensibilidade de marketing digital** — o que me permite pensar em soluções completas, do código à estratégia.
+Hoje, meu principal interesse está em unir **tecnologia e Ciências Sociais**, cruzando desenvolvimento de software, análise de dados e compreensão crítica da sociedade para criar soluções digitais que façam sentido para pessoas reais e tenham impacto social.
 
-> 🎯 Busco oportunidades para aplicar meus conhecimentos, aprender com times incríveis e crescer na área de tecnologia.
+> 🎯 Busco oportunidades e projetos na área de tecnologia onde eu possa aplicar minha base técnica em desenvolvimento web junto a um olhar analítico sobre comportamento, dados e sociedade.
 
 ---
 
